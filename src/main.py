@@ -1,4 +1,5 @@
 from strings_utils import print_string, analyze_case
+from alt_generator import alternating_even_odd
 
 if __name__ == "__main__":
     # Demo: print_string
@@ -13,3 +14,8 @@ if __name__ == "__main__":
     # Demo: print uppercase letters for word 'smogtether'
     smogtether_upper = [ch.upper() for ch in "smogtether"]
     print(smogtether_upper)
+
+    # Demo: alternating generator fow words 'Парне'/'Непарне'
+    gen = alternating_even_odd()
+    for _ in range(6):
+        print(next(gen))
