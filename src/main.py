@@ -9,3 +9,7 @@ if __name__ == "__main__":
     for text in samples:
         result = analyze_case(text)
         print(f"{text!r} -> {result}")
+
+    # Demo: print uppercase letters for word 'smogtether'
+    smogtether_upper = [ch.upper() for ch in "smogtether"]
+    print(smogtether_upper)
