@@ -19,3 +19,14 @@ if __name__ == "__main__":
     gen = alternating_even_odd()
     for _ in range(6):
         print(next(gen))
+
+    # Demo: error calls (intentionally to show error messages)
+    try:
+        print_string(123)  # Помилка: print_string expected str, got int
+    except TypeError as e:
+        print(f"Помилка: {e}")
+
+    try:
+        analyze_case(None)  # Помилка: analyze_case expected str, got NoneType
+    except TypeError as e:
+        print(f"Помилка: {e}")
